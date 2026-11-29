@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+data.csv
+test_probs.npz
+data_german.csv
+timings.json
+.venv/
+data_gmsc.csv
+data_lc/
