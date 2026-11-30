@@ -11,6 +11,7 @@ updates:
     groups:
       pip:
         patterns: ["*"]
+    open-pull-requests-limit: 0
 
   - package-ecosystem: github-actions
     directory: /
@@ -19,3 +20,4 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+    open-pull-requests-limit: 0
